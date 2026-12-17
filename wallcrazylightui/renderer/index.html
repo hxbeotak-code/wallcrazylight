@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'"> -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/chrono.css" />
+ 
+
+  <title>WALL CRAZY LIGHT</title>
+</head>
+
+<body id="body">
+  <!-- <audio src="freejazz.wav"></audio> -->
+ <div class="splash">
+  <div class="modechoice">
+    <h1>CHOOSE MODE</h1>
+    <div class="choices">
+      <div class="choice">Adult</div>
+      <div class="choice">Young</div>
+      <div class="choice">Child</div>
+    </div>
+  </div>
+  <div class="difficultychoice">
+    <h1>CHOOSE DIFFICULTY</h1>
+    <div class="choices">
+      <div class="choice">hard</div>
+      <div class="choice">medium</div>
+      <div class="choice">easy</div>
+    </div>
+  </div>
+  <div class="startgame">
+    <h1>START GAME</h1>
+      <div class="choice">Press (<span class="ok">OK</span>)</div>
+    </div>
+ </div>
+ 
+  <div class="home">
+    <video autoplay muted loop>
+      <source src="assets/videos/back6.mp4" type="video/mp4" />
+    </video>
+
+    <div class="overlay"></div>
+    <div class="timer-wrapper"></div>
+    <div class="home-content">
+        <div class="playeronearea">
+          <div class="playerone">
+            
+            <div class="playerone-score">
+                <div class="carro redloose">000</div>
+                <div class="carro redloose">000</div>
+                <div class="carro redloose">000</div>
+                <div class="carro redloose">000</div>
+                <div class="carro redloose">000</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="resultsarea">
+       <div class="rounds">
+        <span>Round</span> - <span id="round">1</span>
+       </div>
+      <div class="pone">Player 1</div>
+      <div class="ptwo">Player 2</div>
+      <div class="ptop5">TOP 5</div>
+            <div class="container">
+              <div class="countdown countdown--wide" id="countdown">
+                <div class="countdown__fill" id="ticker"></div>
+                <div class="countdown__digit" id="seconds">60</div>
+              
+              </div>
+              <div class="difficulties">DIFFICULTY <br><span class="difficulty">MEDIUM</span></div>
+            </div>
+            
+            <!-- <a class="full-button" id="toggle">Toggle size</a> -->
+        
+         
+        </div>
+
+
+        <div class="playertwoarea">
+          <div class="playertwo">
+            
+            <div class="playertwo-score">
+              <div class="carro redloose">000</div>
+              <div class="carro redloose">000</div>
+              <div class="carro redloose">000</div>
+              <div class="carro redloose">000</div>
+              <div class="carro redloose">000</div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </div>
+
+  <div class="winner"></div>
+  <div class="reactivity">TIME OUT</div>
+  <div class="top5">
+    <span class="toppseudo">ERIC</span>
+    <span class="toppseudo">JEREMIE</span>
+    <span class="toppseudo">SONIA</span>
+    <span class="toppseudo">BLAISE</span>
+    <span class="toppseudo">BERNARD</span>
+  </div>
+  <div class="total">TOTAL <br><span class="score">000</span></div>
+
+
+<!--   <div id="lottiewinnerorg"></div>
+  <div id="lottiewinnerbl"></div> -->
+
+
+<!--   <audio id="audioHit" src="assets/sounds/hitmany.mp3" ></audio>
+  <audio id="audioGmOver" src="assets/sounds/gameover.mp3"></audio> -->
+ 
+  <script type="text/javascript" src="js/text-to-speech.js"></script>
+  
+
+  <script src="js/init.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="../apiService.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/timers.js"></script>
+</body>
+
+</html>

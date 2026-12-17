@@ -1,0 +1,36 @@
+{
+  "name": "wallcrazylight",
+  "productName": "Wall Crazy Light",
+  "version": "1.0.0",
+  "description": "screen ui of wall crazy light arcade game",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "dev": "cross-env NODE_ENV=development electron .",
+    "package": "electron-builder"
+  },
+  "build": {
+    "appId": "com.eliteent2.wallcrazylight",
+    "win": {
+      "target": [
+        "zip",
+        "msi"
+      ]
+    }
+  },
+  "author": "amouzoun omonleye",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "electron-reload": "^2.0.0-alpha.1",
+    "express": "^4.21.2",
+    "lottie-web": "^5.12.2",
+    "serialport": "^12.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^32.1.2",
+    "electron-builder": "^25.1.8"
+  }
+}

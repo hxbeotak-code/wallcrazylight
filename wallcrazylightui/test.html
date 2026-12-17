@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Realistic Rolling Red Sphere</title>
+<style>
+  .container {
+    width: 200px; /* Adjust as needed */
+    height: 50px; /* Adjust as needed */
+    position: relative;
+    overflow: hidden; /* Hide the sphere when it goes out of bounds */
+    /* Optional: Add a subtle "ground" */
+    border-bottom: 1px solid #ccc;
+  }
+
+  .sphere {
+    width: 50px;
+    height: 50px;
+    background-image: radial-gradient(circle at 50% 50%, #ff4d4d 0%, #cc0000 70%, #800000 100%);
+    border-radius: 50%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    animation: roll 3s linear infinite; /* Adjust duration and easing */
+    transform-origin: center center; /* Ensure rotation is around the center */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); /* Add a subtle shadow */
+  }
+
+  @keyframes roll {
+    0% {
+      transform: translateX(0) rotate(0deg);
+    }
+    100% {
+      transform: translateX(calc(200px - 50px)) rotate(360deg); /* Move across the container and rotate */
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="sphere"></div>
+</div>
+
+</body>
+</html>

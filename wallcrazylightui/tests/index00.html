@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Boom Number Animation</title>
+  <style>
+    .boom-number {
+      font-size: 60px;
+      font-weight: bold;
+      color: #e74c3c;
+      animation: boom 2s infinite;
+      display: inline-block;
+    }
+
+    @keyframes boom {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      30% {
+        transform: scale(2);
+        opacity: 0;
+      }
+      60% {
+        transform: scale(0.5);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="boom-number">+5</div>
+</body>
+</html>

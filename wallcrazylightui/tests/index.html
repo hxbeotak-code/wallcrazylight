@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Boom Number Animation</title>
+  <style>
+  .counter {
+  font-size: 3rem;
+  font-weight: bold;
+  animation: fadeIn 1s ease-in-out;
+}
+@keyframes fadeIn {
+  /*from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }*/
+
+  from { opacity: 0; }
+  to { opacity: 1;  }
+}
+</style>
+</head>
+<body>
+  <div class="counter" id="counter">0</div>
+  <script>
+    function animateCount(id, start, end, duration) {
+      const element = document.getElementById(id);
+      let startTimestamp = null;
+      const step = (timestamp) => {
+        if (!startTimestamp) startTimestamp = timestamp;
+        const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+        const current = Math.floor(progress * (end - start) + start);
+        element.textContent = current;
+        if (progress < 1) {
+          window.requestAnimationFrame(step);
+        }
+      };
+      window.requestAnimationFrame(step);
+    }
+    animateCount("counter", 66, 500, 2000); // From 0 to 100 in 2 seconds
+  </script>
+</body>
+</html>

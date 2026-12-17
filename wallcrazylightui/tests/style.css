@@ -1,0 +1,45 @@
+.number-wrapper {
+  position: relative;
+  font-size: 5rem;
+  font-weight: bold;
+  width: 2ch;
+  height: 1em;
+}
+
+.number {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 0.3s ease;
+}
+
+.old {
+  animation: explode 0.6s forwards;
+}
+
+.new {
+  opacity: 0;
+  animation: appear 0.6s 0.6s forwards;
+}
+
+@keyframes explode {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2) rotate(720deg) translateY(-100px);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
